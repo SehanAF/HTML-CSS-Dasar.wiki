@@ -27,3 +27,16 @@
 * Lalu masukan baris, cukup dengan **"<tr>"** (table row).
 * Selanjutnya memasukan kolom, cukup dengan **"<td>"**(table data) "harus di tag <tr>".
 * Lalu tinggal masukan data nya apa.
+
+## A.5. Text Form
+* Cara membuat Text Form cukup dengan **"<form>"**
+* Lalu masukan tag **"<input type ="text">" dengan type nya text seperti dicontoh.
+* Karna di tag input banyak sekali type, jadi yg digunakan hanya text.
+* Jadi Text From itu memungkinkan kita mengirim data ke server, nah mengirim data ke server itu kita memerlukan bahasa lain selain html dan css
+* Yaitu bahasa pemrograman Server said.
+* Selanjutnya untuk menambahkan text melayang di atas input, gunakan atribut **"placeholder="Masukan Nama">"**
+* Selain itu kita bisa menambahkan judul diatasnya, gunakan **"Nama Lengkap :"** di belakang input.
+* Kalau mau input nya di bagian bawah, cukup gunakan tag **"<br>"**
+* gunakan tag **"<label>"** di from untuk seolah olah input dan nama tadi satu komponen(Ngegabung)
+* Selanjutnya ada namanya Tag **"<select>"** untuk variasi data ke bottom, seperti data untuk laki-laki dan perempuan.
+* Lalu jika ingin membuat CheckBox, gunakan tag input type **"CheckBox"** 
