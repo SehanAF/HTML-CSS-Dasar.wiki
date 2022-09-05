@@ -1,7 +1,7 @@
 # A. HTML
 * HTML adalah **HyperText Markup Language**. Sebuah bahasa markah yang digunakan untuk membuat halaman website, atau untuk membuat struktur.
 * Apa yang bisa di lakukan HTML & CSS ? yaitu memungkinkan kita membuat website yang statis. HTML digunakan untuk membuat struktur dihalaman website jika kita bayangkan di badan kita ada kulit, daging, dan didalamnya tulang. HTML ini di ibaratkan Tulang yaitu sebagai struktur/pondasi. Sedangkan CSS untuk menghiasi struktur yang sudah HTML buat, seperti mengubah warna, memberikan warna yang ada di dalam website.
-* **<!DOCTYPE html>** adalah Text yang penting, fungsi nya untuk dokumen type guna memberitahukan kepada borwser/website tentang tipe dokumen kita adalah HTML.
+* **< !DOCTYPE html>** adalah Text yang penting, fungsi nya untuk dokumen type guna memberitahukan kepada borwser/website tentang tipe dokumen kita adalah HTML.
 * **<html></html>** adalah untuk menulis/membuat kode html, jadi sebelum menulis kode html wajib gunakan tag dulu.
 * **<head></head>** adalah untuk menampung informasi tambahan tentang website, seperti title/judul website dll. Lalu di informasi tambahan itu ada apa aja?
 * Yaitu ada tag **<meta charset="utf-8">** tag meta membutuhkan 1 atribut yaitu "utf-8".
