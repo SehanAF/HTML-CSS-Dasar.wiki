@@ -7,7 +7,9 @@
 * Yaitu ada tag **<meta charset="utf-8">** tag meta membutuhkan 1 atribut yaitu "utf-8".
 * Atribut adalah informasi tambahan untuk tag yang posisi nya setelah nama tag, jika tag berdiri sendiri (1 kata saja) lalu jika ada 2 kata maka kata yang ke 2 disebut atribut, dan atribut bisa membutuhkan nilai atau juga tidak membutuhkan nilai.
 * Content adalah sesuatu yang ada di tengah-tengah antara tag pembuka dan penutup, contoh **<html lang="id">disini contentnya>/html>**. Content ini yang akan tampil di website/browser.
-* 
+
+* Tag <nap> untuk menampilkan menu menu di web.
+ 
 ## A.1. Heading
 * Tag heading berfungsi untuk membuat judul di halaman website, ada beberapa ukuran yaitu dari **h1 - h6**
 
