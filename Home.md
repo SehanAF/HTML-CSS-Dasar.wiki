@@ -14,3 +14,16 @@
 ## A.2. Anchor Element
 * Anchor Element adalah untuk membuat link, caranya cukup gunakan tag **<a></a>**.
 * Anchor element membutuhkan atribut, nama atributnya adalah **"href"** yaitu untuk mengarahkan kita ke tujuan yang diinginkan.
+* Untuk menghadapi masalah Link yang InLine yaitu memiliki 2 baris link yang sejajar, maka untuk mencegahnya gunakan tag **:<br>:** (break line),contohnya ada di source code html.
+* Untuk menghadapi masalah Link yang saling menimpa di halaman Html kita buat, maka untuk mencegahnya gunakan atribut **"target="_blank"**. Contohnya kode ada di source code html.
+
+## A.3. Image
+* Ini adalah cara memasukan Image ke html, gunakan tag **"<img src="masukkan link image".
+* Dan ada atribut ke 2, yaitu **"alt="masukan nama image">** ini berfungsi sebagai alternatif tag untuk menginformasikan ketika link tag img src tidak bisa di akses, nah alt ini akan mewakili atau membackup gambar tersebut jikalau terjadi error.
+* Lalu untuk opsi ke 2 memasukkan gambar, yaitu dengan cara mendownload dulu gambarnya lalu save ke source code html. Selanjutnya baru masukan nama logo tersebut dengan formatnya ke **<img src="logo.png misalnya"**.  
+
+## A.4. Table
+* Cara membuat table cukup dengan **"<table>"**
+* Lalu masukan baris, cukup dengan **"<tr>"** (table row).
+* Selanjutnya memasukan kolom, cukup dengan **"<td>"**(table data) "harus di tag <tr>".
+* Lalu tinggal masukan data nya apa.
