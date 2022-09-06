@@ -1,3 +1,6 @@
+# Disclaimer untuk Orang Pelupa!!
+* Gunakan perintah **"!" + Tab** untuk membuat format html secara cepat.
+
 # A. HTML
 * HTML adalah **HyperText Markup Language**. Sebuah bahasa markah yang digunakan untuk membuat halaman website, atau untuk membuat struktur.
 * Apa yang bisa di lakukan HTML & CSS ? yaitu memungkinkan kita membuat website yang statis. HTML digunakan untuk membuat struktur dihalaman website jika kita bayangkan di badan kita ada kulit, daging, dan didalamnya tulang. HTML ini di ibaratkan Tulang yaitu sebagai struktur/pondasi. Sedangkan CSS untuk menghiasi struktur yang sudah HTML buat, seperti mengubah warna, memberikan warna yang ada di dalam website.
