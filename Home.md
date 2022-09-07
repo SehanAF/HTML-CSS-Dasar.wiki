@@ -45,3 +45,9 @@
 * gunakan tag **"<label>"** di from untuk seolah olah input dan nama tadi satu komponen(Ngegabung)
 * Selanjutnya ada namanya Tag **"<select>"** untuk variasi data ke bottom, seperti data untuk laki-laki dan perempuan.
 * Lalu jika ingin membuat CheckBox, gunakan tag input type **"CheckBox"** 
+
+## A.6. Tag div
+* Div singkatan dari division atau pengelompokkan.
+
+# B. CSS
+* Cascading StyleSheet fungsi nya untuk **menghiasi** komponen-komponen atau struktur-struktur yang ada di dalam HTML.
